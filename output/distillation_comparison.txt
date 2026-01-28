@@ -1,0 +1,26 @@
+
+Counts:
+Distill_Category
+Yes_Synthetic    42
+NaN              16
+No                9
+Yes_SoftHard      8
+Name: count, dtype: int64
+
+
+MEAN:
+                  Training_Compute_FLOP  Blended Price (3:1) USD/1M Tokens  Input Price USD/1M Tokens  Output Price USD/1M Tokens
+Distill_Category                                                                                                                 
+NaN                        7.830000e+23                           0.415156                   0.296875                    0.770000
+No                         4.020010e+24                           1.137778                   0.966667                    1.651111
+Yes_SoftHard               8.910000e+23                           0.123437                   0.113750                    0.152500
+Yes_Synthetic              2.412364e+24                           0.447857                   0.413810                    0.550000
+
+
+MEDIAN:
+                  Training_Compute_FLOP  Blended Price (3:1) USD/1M Tokens  Input Price USD/1M Tokens  Output Price USD/1M Tokens
+Distill_Category                                                                                                                 
+NaN                        7.740000e+23                            0.25875                      0.220                       0.335
+No                         4.020010e+24                            0.96000                      0.800                       1.790
+Yes_SoftHard               4.320000e+23                            0.12000                      0.095                       0.150
+Yes_Synthetic              2.106000e+24                            0.22500                      0.215                       0.400

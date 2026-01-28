@@ -1,0 +1,23 @@
+
+Counts:
+Arch_Category
+Dense    49
+NaN      15
+MoE      11
+Name: count, dtype: int64
+
+
+MEAN (by architecture):
+               Training_Compute_FLOP  Blended Price (3:1) USD/1M Tokens  Input Price\nUSD/1M Tokens  Output Price\nUSD/1M Tokens
+Arch_Category                                                                                                                   
+Dense                   1.527253e+24                           0.476224                    0.445510                     0.568367
+MoE                     3.917975e+24                           0.618409                    0.478182                     1.039091
+NaN                     7.830000e+23                           0.436167                    0.310000                     0.814667
+
+
+MEDIAN (by architecture):
+               Training_Compute_FLOP  Blended Price (3:1) USD/1M Tokens  Input Price\nUSD/1M Tokens  Output Price\nUSD/1M Tokens
+Arch_Category                                                                                                                   
+Dense                   1.519010e+24                             0.2000                        0.20                         0.40
+MoE                     4.020010e+24                             0.4025                        0.27                         0.74
+NaN                     7.740000e+23                             0.2700                        0.24                         0.40
